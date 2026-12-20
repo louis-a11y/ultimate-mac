@@ -2,7 +2,7 @@
 
 set -e
 
-REPO="https://raw.githubusercontent.com/SuperLouisYT/UltimateMac/main"
+REPO="https://raw.githubusercontent.com/louis-a11y/ultimate-mac/refs/heads/main"
 
 echo "========================================"
 echo " Ultimate Mac Bootstrap"
@@ -32,7 +32,7 @@ echo "Scaricando installatore..."
 
 curl -fsSL \
     -o "$TMP_DIR/installer.sh" \
-    "$REPO/installer.sh"
+    "$REPO/installers/installer.sh"
 
 chmod +x "$TMP_DIR/installer.sh"
 
