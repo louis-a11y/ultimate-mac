@@ -1,1 +1,8 @@
-
+ULTIMATE_MAC_DIR="/Library/Application Support/Ultimate Mac"
+LOG_DIR="$ULTIMATE_MAC_DIR/logs"
+PERM_LOG_FILE="$LOG_DIR/ultimatemac.log"
+UTILITIES="$ULTIMATE_MAC_DIR/utilities"
+TEMP_DIR="/tmp/UltimateMacInstaller"
+TEMP_LOG_FILE="$TEMP_DIR/installer.log"
+LOG_FILE="$TEMP_LOG_FILE"
+STATE_FILE="/tmp/ultimatemac.install.state"
