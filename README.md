@@ -2,6 +2,12 @@
 Utility utili (credo) per trasformare il tuo computer Mac nel Mac definitivo! Oltre a link a qualche altra utility utile alla fine del README
 # AVVISO
 QUESTO È ANCORA UN WORK IN PROGRESS
+# Installazione
+Per installare Ultimate Mac usare questo comando e seguire le istruzioni a schermo (se serve selezionare qualcosa usate tasti freccia e enter):
+wget -qO /tmp/script.sh https://raw.githubusercontent.com/user/repo/main/script.sh && chmod +x /tmp/script.sh && /tmp/script.sh   
+requisiti minimi:
+un computer Mac (devo ancora capire quale versione di macOS serve)
+Una connessione.a Internet (per la prima installazione e per scaricare utility/moduli (sub-utility) dallo store; il resto funziona senza connessione se non scritto esplicitamente che lo richiede)
 ## License
 
 
