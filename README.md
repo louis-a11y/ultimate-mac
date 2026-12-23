@@ -8,6 +8,7 @@ Per installare Ultimate Mac usare questo comando e seguire le istruzioni a scher
 wget -qO /tmp/bootstrap.sh https://raw.githubusercontent.com/louis-a11y/ultimate-mac/refs/heads/main/installers/bootstrap.sh && chmod +x /tmp/bootstrap.sh && /tmp/bootstrap.sh
 requisiti minimi:
 un computer Mac con macOS 10.15 Catalina o successivo (eventualmente saranno supportate versioni più vecchie)
+Un computer Mac con processore Apple Silicon (tutti i Mac fatti dal 2020 in poi - eventualmente sarà supportato anche processore Intel)
 Una connessione a Internet (per la prima installazione e per scaricare utility/moduli (sub-utility) dallo store; il resto funziona senza connessione se non scritto esplicitamente che lo richiede)
 ## License
 
